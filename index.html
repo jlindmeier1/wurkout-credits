@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wurkout Weekly Credits</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a gym-floor liner note, short and confident.
+   IDEA: the back of a mixtape J-card: tracklist on the left, credits underneath.
+   PICTURE: a tempo curve, warm-up to peak to cool-down, drawn as bars.
+   COLOUR and TYPE: hot red #ff3b30 on near-black, white text; Archivo 800 titles, Inter body.
+   LAYOUT: one band with title and tempo picture, then a credits band. */
+:root{color-scheme:light dark;--bg:light-dark(#fff6f4,#111214);--ink:light-dark(#17171a,#f4f4f6);--muted:light-dark(#5a5a63,#a7a7b0);--hot:#ff3b30;--panel:light-dark(#ffffff,#1b1c20);--line:light-dark(#f0d6d2,#2a2b31)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1000px;margin:0 auto}
+h1{font:800 clamp(34px,6vw,52px)/1.05 Archivo,Inter,sans-serif;margin:0 0 12px;text-wrap:balance}
+h2{font:800 22px/1.2 Archivo,Inter,sans-serif;margin:0 0 10px}
+p{margin:0 0 14px;max-width:62ch}
+.lede{color:var(--muted);font-size:17px}
+.curve{display:flex;align-items:flex-end;gap:6px;height:180px;margin:28px 0 8px;padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.curve span{flex:1;background:var(--hot);border-radius:4px 4px 0 0;opacity:.9;transform-origin:bottom;animation:rise .8s ease-out both}
+.legend{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;padding:0 4px}
+.credits{background:var(--panel);border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.card{padding:20px;border:1px solid var(--line);border-radius:14px}
+a{color:var(--hot);font-weight:600;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:4px}
+.small{font-size:13px;color:var(--muted)}
+@keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){.curve span{animation:none}}
+</style>
+</head>
+<body>
+<section class="band">
+  <div class="wrap">
+    <h1>Wurkout Weekly</h1>
+    <p class="lede">Personal workout playlists, rebuilt every week and put in order by tempo: an easy start, a long climb, a hard peak, then a cool-down.</p>
+    <div class="curve" id="curve" aria-label="Tempo rises from about 95 to 130 beats per minute, then falls back"></div>
+    <div class="legend"><span>Warm-up</span><span>Peak</span><span>Cool-down</span></div>
+  </div>
+</section>
+<section class="band credits">
+  <div class="wrap grid">
+    <div class="card">
+      <h2>Tempo data</h2>
+      <p>Song tempos (BPM) come from <a href="https://getsongbpm.com">GetSongBPM</a>, a free database of song tempos and keys.</p>
+    </div>
+    <div class="card">
+      <h2>Music</h2>
+      <p>Songs are played through Apple Music. This is a personal, non-commercial project.</p>
+    </div>
+  </div>
+  <div class="wrap"><p class="small" style="margin-top:24px">The tempo curve above shows the shape each playlist follows.</p></div>
+</section>
+<script>
+{
+  const bpm=[95,98,102,106,110,114,118,121,124,126,128,130,130,129,126,120,112,104,98];
+  const min=80,max=135;
+  document.getElementById('curve').innerHTML=bpm.map((b,i)=>`<span style="height:${Math.round((b-min)/(max-min)*100)}%;animation-delay:${i*30}ms"></span>`).join('');
+}
+</script>
+</body>
+</html>
