@@ -3,65 +3,189 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wurkout Weekly Credits</title>
+<title>Wurkout Weekly</title>
+<meta name="claude:search" content="A weekly liner-note page for three tempo-ordered workout playlists. Shows each week's tracklist with a bar chart of song tempos from warm-up to peak to cool-down, which songs are new finds, and what changed on three copied chart playlists. Dark mixtape-card look in hot red.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a gym-floor liner note, short and confident.
-   IDEA: the back of a mixtape J-card: tracklist on the left, credits underneath.
-   PICTURE: a tempo curve, warm-up to peak to cool-down, drawn as bars.
-   COLOUR and TYPE: hot red #ff3b30 on near-black, white text; Archivo 800 titles, Inter body.
-   LAYOUT: one band with title and tempo picture, then a credits band. */
-:root{color-scheme:light dark;--bg:light-dark(#fff6f4,#111214);--ink:light-dark(#17171a,#f4f4f6);--muted:light-dark(#5a5a63,#a7a7b0);--hot:#ff3b30;--panel:light-dark(#ffffff,#1b1c20);--line:light-dark(#f0d6d2,#2a2b31)}
+   IDEA: the back of a mixtape J-card: this week's tempo curve, the tracklist, then the B-side (chart copies).
+   PICTURE: the real tempo of every song as a bar, red for new finds, so the warm-up, climb, peak and cool-down are visible.
+   COLOUR and TYPE: hot red #ff3b30 on near-black (warm white by day); Archivo 800 titles, Inter body.
+   LAYOUT: header with week stats, playlist switcher, chart, tracklist; then new finds and chart copies; credits last. */
+:root{color-scheme:light dark;--bg:light-dark(#fff6f4,#111214);--ink:light-dark(#17171a,#f4f4f6);--muted:light-dark(#5a5a63,#a7a7b0);--hot:#ff3b30;--own:light-dark(#c9b8b5,#4a4b53);--panel:light-dark(#ffffff,#1b1c20);--line:light-dark(#f0d6d2,#2a2b31)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
-.wrap{max-width:1000px;margin:0 auto}
-h1{font:800 clamp(34px,6vw,52px)/1.05 Archivo,Inter,sans-serif;margin:0 0 12px;text-wrap:balance}
-h2{font:800 22px/1.2 Archivo,Inter,sans-serif;margin:0 0 10px}
-p{margin:0 0 14px;max-width:62ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+h1{font:800 clamp(36px,6vw,52px)/1.05 Archivo,Inter,sans-serif;margin:0 0 8px;text-wrap:balance}
+h2{font:800 24px/1.2 Archivo,Inter,sans-serif;margin:0 0 6px}
+h3{font:800 18px/1.25 Archivo,Inter,sans-serif;margin:0 0 4px}
+p{margin:0 0 12px;max-width:66ch}
 .lede{color:var(--muted);font-size:17px}
-.curve{display:flex;align-items:flex-end;gap:6px;height:180px;margin:28px 0 8px;padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
-.curve span{flex:1;background:var(--hot);border-radius:4px 4px 0 0;opacity:.9;transform-origin:bottom;animation:rise .8s ease-out both}
-.legend{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;padding:0 4px}
-.credits{background:var(--panel);border-top:1px solid var(--line)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
-.card{padding:20px;border:1px solid var(--line);border-radius:14px}
+.muted{color:var(--muted)}.small{font-size:13px;color:var(--muted)}
+.stats{display:flex;flex-wrap:wrap;gap:12px 32px;margin:20px 0 4px}
+.stat b{display:block;font:800 clamp(28px,4vw,36px)/1 Archivo,sans-serif}
+.stat span{font-size:13px;color:var(--muted)}
+.stat.hot b{color:var(--hot)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 16px}
+.tabs button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--hot);border-color:var(--hot);color:#fff}
+button:focus-visible,a:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;align-items:baseline;margin-bottom:10px}
+.fig{position:relative;height:clamp(200px,32vw,280px)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--muted);margin-top:8px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+table{width:100%;border-collapse:collapse;margin-top:18px}
+th{font-size:13px;font-weight:600;color:var(--muted);text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.t{font-weight:600}.a{color:var(--muted);font-size:14px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;margin:2px 4px 0 0;white-space:nowrap}
+.tag.new{background:var(--hot);color:#fff}
+.tag.first{border:1px solid var(--line);color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+ol.list{margin:8px 0 0;padding-left:22px}ol.list li{margin:6px 0}
+.side{background:var(--panel);border-top:1px solid var(--line)}
 a{color:var(--hot);font-weight:600;text-underline-offset:3px}
-a:focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:4px}
-.small{font-size:13px;color:var(--muted)}
+#err{display:none}
+@media(max-width:600px){table{font-size:14px}.hide-s{display:none}}
+@media (prefers-reduced-motion:no-preference){.bar{transform-box:fill-box;transform-origin:bottom;animation:rise .6s ease-out both}}
 @keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
-@media (prefers-reduced-motion:reduce){.curve span{animation:none}}
 </style>
 </head>
 <body>
 <section class="band">
   <div class="wrap">
     <h1>Wurkout Weekly</h1>
-    <p class="lede">Personal workout playlists, rebuilt every week and put in order by tempo: an easy start, a long climb, a hard peak, then a cool-down.</p>
-    <div class="curve" id="curve" aria-label="Tempo rises from about 95 to 130 beats per minute, then falls back"></div>
-    <div class="legend"><span>Warm-up</span><span>Peak</span><span>Cool-down</span></div>
+    <p class="lede" id="lede">Three workout playlists, rebuilt every Monday and put in order by tempo: an easy start, a long climb, a hard peak, then a cool-down.</p>
+    <div class="stats" id="stats"></div>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="card" id="pl">
+      <p class="muted">Loading this week's playlists…</p>
+    </div>
+    <p id="err" class="card">This week's tracklist could not be loaded. Try again in a moment.</p>
   </div>
 </section>
-<section class="band credits">
+
+<section class="band side">
+  <div class="wrap">
+    <h2>New finds this week</h2>
+    <p class="muted">Songs from Apple's workout and dance playlists that aren't in the library yet, across all three playlists.</p>
+    <div class="grid" id="finds"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Chart copies</h2>
+    <p class="muted">Weekly Apple Music copies of three Spotify playlists, refreshed Fridays.</p>
+    <div class="grid" id="charts"></div>
+  </div>
+</section>
+
+<section class="band side">
   <div class="wrap grid">
-    <div class="card">
-      <h2>Tempo data</h2>
-      <p>Song tempos (BPM) come from <a href="https://getsongbpm.com">GetSongBPM</a>, a free database of song tempos and keys.</p>
-    </div>
-    <div class="card">
-      <h2>Music</h2>
-      <p>Songs are played through Apple Music. This is a personal, non-commercial project.</p>
-    </div>
+    <div><h3>Tempo data</h3><p class="small">Tempos (BPM) are estimates. Tempo lookups credit <a href="https://getsongbpm.com">GetSongBPM</a>, a free database of song tempos and keys.</p></div>
+    <div><h3>Music</h3><p class="small">Songs play through Apple Music. A personal, non-commercial project. Page updated <span id="upd">weekly</span>.</p></div>
   </div>
-  <div class="wrap"><p class="small" style="margin-top:24px">The tempo curve above shows the shape each playlist follows.</p></div>
 </section>
+
 <script>
 {
-  const bpm=[95,98,102,106,110,114,118,121,124,126,128,130,130,129,126,120,112,104,98];
-  const min=80,max=135;
-  document.getElementById('curve').innerHTML=bpm.map((b,i)=>`<span style="height:${Math.round((b-min)/(max-min)*100)}%;animation-delay:${i*30}ms"></span>`).join('');
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const short = { mixed: 'Mixed', hiphop: 'Hip-Hop', edm: 'EDM' };
+  let data = null, cur = null, ro = null;
+
+  function stats() {
+    const all = data.playlists.flatMap((p) => p.songs);
+    const fresh = all.filter((s) => !s.yours).length;
+    const debuts = all.filter((s) => s.debut).length;
+    const lo = Math.min(...data.playlists.map((p) => p.bpm[0])), hi = Math.max(...data.playlists.map((p) => p.bpm[1]));
+    const built = data.playlists[0]?.built || '';
+    document.getElementById('lede').textContent = `Week of ${built}. Three workout playlists, rebuilt every Monday and put in order by tempo: an easy start, a long climb, a hard peak, then a cool-down.`;
+    document.getElementById('stats').innerHTML = [
+      [all.length, 'songs this week', ''], [fresh, 'new finds', 'hot'], [debuts, 'first time in rotation', ''], [`${lo}–${hi}`, 'BPM range', '']
+    ].map(([b, s, c]) => `<div class="stat ${c}"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+    document.getElementById('upd').textContent = data.updated;
+  }
+
+  function tabs() {
+    document.getElementById('tabs').innerHTML = data.playlists.map((p) =>
+      `<button role="tab" id="tab-${esc(p.variant)}" data-v="${esc(p.variant)}" aria-selected="${p.variant === cur}">${esc(short[p.variant] || p.name)}</button>`).join('');
+  }
+
+  function drawChart(p) {
+    const s = document.getElementById('chart'); if (!s) return;
+    const W = s.clientWidth, H = s.clientHeight, n = p.songs.length;
+    const padB = 22, padT = 18, padL = W < 520 ? 4 : 34;
+    const lo = Math.min(60, p.bpm[0] - 10), hi = p.bpm[1] + 5;
+    const y = (b) => H - padB - ((b - lo) / (hi - lo)) * (H - padB - padT);
+    const gap = W < 520 ? 1 : 3, bw = (W - padL) / n - gap;
+    let g = '';
+    if (W >= 520) for (const t of [80, 100, 120, 140, 160]) if (t > lo && t < hi) g += `<line x1="${padL}" x2="${W}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="0" y="${y(t) + 4}" font-size="11" fill="var(--muted)">${t}</text>`;
+    const bars = p.songs.map((x, i) => {
+      if (x.bpm == null) return '';
+      const X = padL + i * (bw + gap), Y = y(x.bpm);
+      return `<rect class="bar" style="animation-delay:${i * 12}ms" x="${X.toFixed(1)}" y="${Y.toFixed(1)}" width="${Math.max(bw, 1).toFixed(1)}" height="${(H - padB - Y).toFixed(1)}" rx="2" fill="${x.yours ? 'var(--own)' : 'var(--hot)'}"><title>${i + 1}. ${esc(x.title)} – ${esc(x.artist)} · ${x.bpm} BPM</title></rect>`;
+    }).join('');
+    const lab = [['Warm-up', 0.04, 'start'], ...(W < 520 ? [] : [['Peak', 0.72, 'middle']]), ['Cool-down', 0.995, 'end']]
+      .map(([t, f, a]) => `<text x="${(padL + f * (W - padL)).toFixed(0)}" y="${H - 5}" font-size="12" fill="var(--muted)" text-anchor="${a}">${t}</text>`).join('');
+    s.innerHTML = g + bars + lab;
+  }
+
+  function show(v) {
+    const p = data.playlists.find((x) => x.variant === v) || data.playlists[0];
+    cur = p.variant; tabs();
+    const rows = p.songs.map((x, i) => `<tr><td class="n">${i + 1}</td><td><div class="t">${esc(x.title)}</div><div class="a">${esc(x.artist)}</div>${x.yours ? '' : '<span class="tag new">New find</span>'}${x.debut && x.yours ? '<span class="tag first">First time in rotation</span>' : ''}</td><td class="n">${x.bpm ?? '–'}${x.guess ? '<span class="small">*</span>' : ''}</td></tr>`).join('');
+    document.getElementById('pl').innerHTML = `
+      <div class="head"><h2>${esc(p.name)}</h2><span class="small">Built ${esc(p.built)} · ${p.songs.length} songs · ${p.bpm[0]}–${p.bpm[1]} BPM</span></div>
+      <p class="muted">${p.yours} from your playlists, ${p.fresh} new finds. ${p.firstWeek ? 'First week of this playlist.' : p.repeats ? `${p.repeats} songs carried over from last week.` : 'No repeats from last week.'}</p>
+      <div class="fig"><svg id="chart" role="img" aria-label="Tempo of each song in order, rising from ${p.songs[0]?.bpm} to a peak and falling back to ${p.songs.at(-1)?.bpm} BPM"></svg></div>
+      <div class="key"><span><i style="background:var(--own)"></i>Your songs</span><span><i style="background:var(--hot)"></i>New finds</span><span>Tap or hover a bar for the song</span></div>
+      <table><thead><tr><th class="n">#</th><th>Song</th><th class="n">BPM</th></tr></thead><tbody>${rows}</tbody></table>
+      ${p.songs.some((x) => x.guess) ? '<p class="small" style="margin-top:10px">* Tempo is a rough guess for this song.</p>' : ''}`;
+    if (ro) ro.disconnect();
+    ro = new ResizeObserver(() => drawChart(p)); ro.observe(document.getElementById('chart'));
+    if (location.hash.slice(1) !== cur) history.replaceState(null, '', '#' + cur);
+  }
+
+  function finds() {
+    document.getElementById('finds').innerHTML = data.playlists.map((p) => {
+      const f = p.songs.filter((x) => !x.yours);
+      return `<div class="card"><h3>${esc(short[p.variant] || p.name)}</h3><p class="small">${f.length} new finds</p><ol class="list">${f.map((x) => `<li><span class="t">${esc(x.title)}</span> <span class="a">${esc(x.artist)}</span></li>`).join('')}</ol></div>`;
+    }).join('');
+  }
+
+  function charts() {
+    document.getElementById('charts').innerHTML = (data.spotify || []).map((c) => {
+      let body;
+      if (c.firstWeek) body = `<p class="small">Changes show up here after Friday's refresh. At the top right now:</p><ol class="list">${c.top.map((x) => `<li><span class="t">${esc(x.title)}</span> <span class="a">${esc(x.artist)}</span></li>`).join('')}</ol>`;
+      else if (!c.added.length) body = '<p class="small">No new songs this week.</p>';
+      else body = `<p class="small">${c.added.length} new this week${c.dropped ? `, ${c.dropped} dropped off` : ''}:</p><ol class="list">${c.added.map((x) => `<li><span class="t">${esc(x.title)}</span> <span class="a">${esc(x.artist)}</span>${x.onApple ? '' : ' <span class="small">(not on Apple Music)</span>'}</li>`).join('')}</ol>`;
+      return `<div class="card"><div class="head"><h3>${esc(c.name)}</h3><span class="small">${esc(c.updated)}</span></div><p class="small">${c.onApple} of ${c.total} songs on Apple Music</p>${body}</div>`;
+    }).join('') || '<p class="small">No chart copies yet.</p>';
+  }
+
+  document.getElementById('tabs').addEventListener('click', (e) => { const b = e.target.closest('button[data-v]'); if (b) show(b.dataset.v); });
+  document.getElementById('tabs').addEventListener('keydown', (e) => {
+    if (!['ArrowLeft', 'ArrowRight'].includes(e.key)) return;
+    const vs = data.playlists.map((p) => p.variant), i = vs.indexOf(cur);
+    show(vs[(i + (e.key === 'ArrowRight' ? 1 : vs.length - 1)) % vs.length]);
+    document.getElementById('tab-' + cur)?.focus();
+  });
+  addEventListener('hashchange', () => { const h = location.hash.slice(1); if (data && h && h !== cur) show(h); });
+
+  fetch('data.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
+    data = d;
+    if (!data.playlists?.length) throw new Error('empty');
+    stats(); finds(); charts();
+    const h = location.hash.slice(1);
+    show(data.playlists.some((p) => p.variant === h) ? h : data.playlists[0].variant);
+  }).catch(() => { document.getElementById('pl').style.display = 'none'; document.getElementById('err').style.display = 'block'; });
 }
 </script>
 </body>
