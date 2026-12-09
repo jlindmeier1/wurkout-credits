@@ -1,0 +1,1238 @@
+{
+ "updated": "Tue, Dec 8",
+ "updatedAt": 1796777565919,
+ "playlists": [
+  {
+   "variant": "mixed",
+   "name": "Wurkout Weekly",
+   "built": "Mon, Dec 7",
+   "builtAt": 1796644948110,
+   "firstWeek": false,
+   "songs": [
+    {
+     "title": "HiiiPower",
+     "artist": "Kendrick Lamar",
+     "bpm": 76,
+     "yours": true,
+     "debut": false,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Killing In the Name",
+     "artist": "Rage Against the Machine",
+     "bpm": 89,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "You Mad (feat. Swizz Beatz)",
+     "artist": "Juvenile",
+     "bpm": 90,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "m.A.A.d city (feat. MC Eiht)",
+     "artist": "Kendrick Lamar",
+     "bpm": 91,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "NEVER",
+     "artist": "JID",
+     "bpm": 100,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "wgft (feat. Burna Boy)",
+     "artist": "Gunna",
+     "bpm": 120,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Famous",
+     "artist": "Kanye West",
+     "bpm": 124,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Thank You (Not So Bad)",
+     "artist": "Dimitri Vegas & Like Mike, Tiësto & Dido",
+     "bpm": 124,
+     "yours": false,
+     "debut": false,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Buss Down (1 Thing)",
+     "artist": "2Rare & Amerie",
+     "bpm": 125,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Purple Lamborghini",
+     "artist": "Skrillex & Rick Ross",
+     "bpm": 125,
+     "yours": false,
+     "debut": false,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "RVN (Raven)",
+     "artist": "Tiësto",
+     "bpm": 128,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Leave The World Behind (feat. Deborah Cox) [Radio Edit]",
+     "artist": "Axwell, Sebastian Ingrosso, Angello & Laidback Luke",
+     "bpm": 128,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Black Skinhead",
+     "artist": "Kanye West",
+     "bpm": 130,
+     "yours": true,
+     "debut": false,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "No Hands (feat. Roscoe Dash & Wale)",
+     "artist": "Waka Flocka Flame",
+     "bpm": 133,
+     "yours": true,
+     "debut": false,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Promises (Skrillex & Nero Remix)",
+     "artist": "Nero",
+     "bpm": 140,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Sum 2 Prove",
+     "artist": "Lil Baby",
+     "bpm": 140,
+     "yours": true,
+     "debut": false,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Make It Bun Dem",
+     "artist": "Skrillex & Damian \"Jr. Gong\" Marley",
+     "bpm": 140,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "GANG GANG",
+     "artist": "JACKBOYS & Sheck Wes",
+     "bpm": 140,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Traffic (feat. Chief Keef)",
+     "artist": "Lil Reese",
+     "bpm": 140,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Baptize (feat. Ant Clemons)",
+     "artist": "Spillage Village, JID & EARTHGANG",
+     "bpm": 140,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "BROTHER STONE (FEAT. KODAK BLACK)",
+     "artist": "Don Toliver",
+     "bpm": 140,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "AH HA",
+     "artist": "Cardi B",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Konnichiwa",
+     "artist": "Future",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "From The Bottom",
+     "artist": "BigXthaPlug",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Let's Go (Remix)",
+     "artist": "Key Glock & Young Dolph",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Dust",
+     "artist": "Drake",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Help Me",
+     "artist": "Real Boston Richey",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "BA",
+     "artist": "Quavo & Future",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Faneto",
+     "artist": "Chief Keef",
+     "bpm": 143,
+     "yours": true,
+     "debut": false,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Wyclef Jean",
+     "artist": "Young Thug",
+     "bpm": 150,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "March Madness",
+     "artist": "Future",
+     "bpm": 150,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Bow Bow Bow",
+     "artist": "Zeddy Will",
+     "bpm": 150,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "She Ready",
+     "artist": "Key Glock",
+     "bpm": 150,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "SICKO MODE",
+     "artist": "Travis Scott",
+     "bpm": 155,
+     "yours": true,
+     "debut": false,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "at my purest (feat. Offset)",
+     "artist": "Gunna",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "GFU (feat. Yung Kayo)",
+     "artist": "Young Stoner Life, Yak Gotti & Sheck Wes",
+     "bpm": 140,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Badders",
+     "artist": "PEEKABOO, Flowdan & Skrillex",
+     "bpm": 140,
+     "yours": true,
+     "debut": false,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "SHADOWS",
+     "artist": "John Summit & LAVINIA",
+     "bpm": 125,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Waves",
+     "artist": "Surf Mesa & Goth Babe",
+     "bpm": 120,
+     "yours": false,
+     "debut": false,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Damage Control (feat. Wale & Pusha T)",
+     "artist": "Culture Jam",
+     "bpm": 90,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    }
+   ],
+   "bpm": [
+    76,
+    155
+   ],
+   "yours": 20,
+   "fresh": 20,
+   "debuts": 30,
+   "repeats": 0
+  },
+  {
+   "variant": "hiphop",
+   "name": "Wurkout Weekly · Hip-Hop",
+   "built": "Mon, Dec 7",
+   "builtAt": 1796644935613,
+   "firstWeek": false,
+   "songs": [
+    {
+     "title": "Backseat Freestyle",
+     "artist": "Kendrick Lamar",
+     "bpm": 80,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Legend Has It",
+     "artist": "Run The Jewels",
+     "bpm": 85,
+     "yours": true,
+     "debut": false,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Bitch, Don’t Kill My Vibe",
+     "artist": "Kendrick Lamar",
+     "bpm": 90,
+     "yours": true,
+     "debut": false,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "F**k Up Some Commas",
+     "artist": "Future",
+     "bpm": 123,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Down Bad (feat. JID, Bas, J. Cole, EARTHGANG & Young Nudy)",
+     "artist": "Dreamville",
+     "bpm": 140,
+     "yours": true,
+     "debut": false,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Superhero (Heroes & Villains)",
+     "artist": "Metro Boomin, Future & Chris Brown",
+     "bpm": 140,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Christopher Walking",
+     "artist": "Pop Smoke",
+     "bpm": 140,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Wit Da Racks (feat. 21 Savage, Travis Scott & Yak Gotti)",
+     "artist": "Young Thug",
+     "bpm": 140,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Ca$ino",
+     "artist": "Baby Keem",
+     "bpm": 140,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Drip BBQ",
+     "artist": "Metro Boomin, J Money, Quavo, Waka Flocka Flame & DJ Spinz",
+     "bpm": 140,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "W Y O (What You On) [feat. Young Thug]",
+     "artist": "Mike WiLL Made-It",
+     "bpm": 140,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Us",
+     "artist": "Lil Reese",
+     "bpm": 140,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Go 2 War",
+     "artist": "Snug",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Begging Me Please",
+     "artist": "Boosie Badazz & C-Murder",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Calling From Rio",
+     "artist": "YoungBoy Never Broke Again",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "WTF GOIN",
+     "artist": "Belly Gang Kushington & 21 Savage",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Swing My Way",
+     "artist": "Offset",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Too Bad",
+     "artist": "Rich The Kid & Gunna",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Help Me",
+     "artist": "Real Boston Richey",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Patty Cake",
+     "artist": "Quavo & Takeoff",
+     "bpm": 140,
+     "yours": false,
+     "debut": false,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "OK",
+     "artist": "Belly Gang Kushington",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Back In That Mode (feat. YFN Lucci)",
+     "artist": "Offset",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Underdog",
+     "artist": "Roddy Ricch",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Diamonds In The Face",
+     "artist": "6ixbuzz & NorthSideBenji",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Cold Shower (feat. Project Pat)",
+     "artist": "Skepta",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "H•a•m",
+     "artist": "Kanye West & JAŸ-Z",
+     "bpm": 142,
+     "yours": true,
+     "debut": false,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Life Is Good (feat. Drake)",
+     "artist": "Future",
+     "bpm": 148,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Goldie",
+     "artist": "A$AP Rocky",
+     "bpm": 150,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "All Day (feat. Theophilus London, Allan Kingdom & Paul McCartney)",
+     "artist": "Kanye West",
+     "bpm": 150,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "MELTDOWN (feat. Drake)",
+     "artist": "Travis Scott",
+     "bpm": 150,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Mr. Do Something",
+     "artist": "Lil Baby",
+     "bpm": 150,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "pop it",
+     "artist": "Gunna",
+     "bpm": 150,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "A+",
+     "artist": "Key Glock",
+     "bpm": 150,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Party With The Boys",
+     "artist": "Don Toliver",
+     "bpm": 150,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "In A Minute",
+     "artist": "Lil Baby",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Throw That Money",
+     "artist": "Flo Milli",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Yiccen",
+     "artist": "Wiz Khalifa",
+     "bpm": 140,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "M&M (feat. Lil Baby)",
+     "artist": "Rvssian & Future",
+     "bpm": 140,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "Pop It",
+     "artist": "Bankroll Freddie & Megan Thee Stallion",
+     "bpm": 140,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    },
+    {
+     "title": "fukumean",
+     "artist": "Gunna",
+     "bpm": 120,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": true
+    }
+   ],
+   "bpm": [
+    80,
+    150
+   ],
+   "yours": 20,
+   "fresh": 20,
+   "debuts": 35,
+   "repeats": 0
+  },
+  {
+   "variant": "edm",
+   "name": "Wurkout Weekly · EDM",
+   "built": "Mon, Dec 7",
+   "builtAt": 1796644942208,
+   "firstWeek": false,
+   "songs": [
+    {
+     "title": "Higher Ground",
+     "artist": "TNGHT",
+     "bpm": 100,
+     "yours": true,
+     "debut": false,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Turn Down for What",
+     "artist": "DJ Snake & Lil Jon",
+     "bpm": 100,
+     "yours": false,
+     "debut": false,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Bangarang (feat. Sirah)",
+     "artist": "Skrillex",
+     "bpm": 110,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "ENERGY",
+     "artist": "Disclosure",
+     "bpm": 124,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Paradise Again",
+     "artist": "Swedish House Mafia",
+     "bpm": 124,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Face to Face",
+     "artist": "Daft Punk",
+     "bpm": 124,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Don't Wake Me Up",
+     "artist": "James Hype",
+     "bpm": 124,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Dream Bigger (Radio Edit)",
+     "artist": "Axwell Λ Ingrosso",
+     "bpm": 124,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Whatcha Do to Me",
+     "artist": "Acraze",
+     "bpm": 124,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Saving Up",
+     "artist": "Dom Dolla",
+     "bpm": 125,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "This Is What It Feels Like (feat. Trevor Guthrie)",
+     "artist": "Armin van Buuren",
+     "bpm": 126,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Where You Are",
+     "artist": "John Summit & HAYLA",
+     "bpm": 126,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Looking For Me",
+     "artist": "Paul Woolford, Diplo & Kareen Lomax",
+     "bpm": 126,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "This Is What It Feels Like (feat. Trevor Guthrie)",
+     "artist": "Armin van Buuren",
+     "bpm": 126,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Heroes (We Could Be) [feat. Tove Lo]",
+     "artist": "Alesso",
+     "bpm": 126,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Body (Dzeko Remix)",
+     "artist": "Loud Luxury & brando",
+     "bpm": 126,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "I Remember (Vocal Mix)",
+     "artist": "deadmau5 & Kaskade",
+     "bpm": 128,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Calling (Lose My Mind) [Radio Edit] [feat. Ryan Tedder]",
+     "artist": "Sebastian Ingrosso & Alesso",
+     "bpm": 128,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "There for You",
+     "artist": "Martin Garrix & Troye Sivan",
+     "bpm": 128,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Ghosts 'n' Stuff",
+     "artist": "deadmau5",
+     "bpm": 128,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "It Was You",
+     "artist": "Calvin Harris & Firebeatz",
+     "bpm": 128,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "DANGER DANGER",
+     "artist": "Dom Dolla, Solomun & Skepta",
+     "bpm": 128,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Internet Friends",
+     "artist": "Knife Party",
+     "bpm": 128,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Gold Skies (feat. Aleesia) [Radio Edit]",
+     "artist": "Sander van Doorn, Martin Garrix & DVBBS",
+     "bpm": 128,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Animals",
+     "artist": "Martin Garrix",
+     "bpm": 128,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Louder (Radio Edit)",
+     "artist": "Dimitri Vegas & Like Mike & Vinai",
+     "bpm": 128,
+     "yours": false,
+     "debut": false,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Concrete Angel",
+     "artist": "Gareth Emery & Christina Novelli",
+     "bpm": 130,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Endorphin",
+     "artist": "Burial",
+     "bpm": 135,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Core",
+     "artist": "RL Grime",
+     "bpm": 140,
+     "yours": false,
+     "debut": false,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Me and You",
+     "artist": "Nero",
+     "bpm": 140,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Archangel",
+     "artist": "Burial",
+     "bpm": 136,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Hero (feat. Elizaveta)",
+     "artist": "Pegboard Nerds",
+     "bpm": 150,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "HOT",
+     "artist": "Onhell & Wreckno",
+     "bpm": 150,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "B.O.B.",
+     "artist": "Subtronics & Crankdat",
+     "bpm": 150,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Sun & Moon (Original Mix) [feat. Richard Bedford]",
+     "artist": "Above & Beyond",
+     "bpm": 128,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Iron",
+     "artist": "Calvin Harris & Nicky Romero",
+     "bpm": 128,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Opus",
+     "artist": "Eric Prydz",
+     "bpm": 126,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "SHADOWS",
+     "artist": "John Summit & LAVINIA",
+     "bpm": 125,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "When You Were Young",
+     "artist": "Galantis",
+     "bpm": 124,
+     "yours": false,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    },
+    {
+     "title": "Harder Better Faster Stronger",
+     "artist": "Daft Punk",
+     "bpm": 123,
+     "yours": true,
+     "debut": true,
+     "lastWeek": false,
+     "guess": false
+    }
+   ],
+   "bpm": [
+    100,
+    150
+   ],
+   "yours": 20,
+   "fresh": 20,
+   "debuts": 36,
+   "repeats": 0
+  }
+ ],
+ "spotify": [
+  {
+   "key": "rapcaviar",
+   "name": "RapCaviar",
+   "label": "Spotify's RapCaviar",
+   "updated": "Sun, Dec 6",
+   "total": 50,
+   "onApple": 50,
+   "firstWeek": true,
+   "added": [],
+   "dropped": 0,
+   "top": [
+    {
+     "title": "NEW LIFE (feat. Ye)",
+     "artist": "Don Toliver, Ye"
+    },
+    {
+     "title": "Burn This Shit Down (from GTAVI: The Album)",
+     "artist": "Travis Scott, Grand Theft Auto VI"
+    },
+    {
+     "title": "Ya Hit (feat. Drake, Travis Scott & Loe Shimmy)",
+     "artist": "Future, Drake, Travis Scott, Loe Shimmy"
+    },
+    {
+     "title": "VOGUE (feat. Tame Impala & FKA Twigs)",
+     "artist": "Don Toliver, Tame Impala, FKA twigs"
+    },
+    {
+     "title": "Most Highest",
+     "artist": "Lil Baby"
+    }
+   ]
+  },
+  {
+   "key": "mint",
+   "name": "mint",
+   "label": "Spotify's mint",
+   "updated": "Sun, Dec 6",
+   "total": 75,
+   "onApple": 74,
+   "firstWeek": true,
+   "added": [],
+   "dropped": 0,
+   "top": [
+    {
+     "title": "Addicted",
+     "artist": "Larry Latenight, CircoLoco Records"
+    },
+    {
+     "title": "WORLDWIDE",
+     "artist": "PAWSA"
+    },
+    {
+     "title": "Be Free",
+     "artist": "BLOND:ISH, HAYLA"
+    },
+    {
+     "title": "DANGER DANGER (feat. Skepta)",
+     "artist": "Dom Dolla, Solomun, Skepta"
+    },
+    {
+     "title": "Break Ya Neck",
+     "artist": "MPH, IRAH"
+    }
+   ]
+  },
+  {
+   "key": "hotcountry",
+   "name": "Hot Country",
+   "label": "Spotify's Hot Country",
+   "updated": "Sun, Dec 6",
+   "total": 50,
+   "onApple": 50,
+   "firstWeek": true,
+   "added": [],
+   "dropped": 0,
+   "top": [
+    {
+     "title": "Just A Woman",
+     "artist": "Lainey Wilson"
+    },
+    {
+     "title": "Sleepless in a Hotel Room",
+     "artist": "Luke Combs"
+    },
+    {
+     "title": "Last Thing You Need (from GTAVI: The Album)",
+     "artist": "Morgan Wallen, Grand Theft Auto VI"
+    },
+    {
+     "title": "Be Her",
+     "artist": "Ella Langley"
+    },
+    {
+     "title": "No Need For Leavin'",
+     "artist": "Kameron Marlowe"
+    }
+   ]
+  }
+ ]
+}
