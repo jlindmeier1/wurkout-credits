@@ -1,11 +1,11 @@
 {
- "updated": "Tue, Dec 8",
- "updatedAt": 1796777565919,
+ "updated": "Dec 11",
+ "updatedAt": 1797019682881,
  "playlists": [
   {
    "variant": "mixed",
    "name": "Wurkout Weekly",
-   "built": "Mon, Dec 7",
+   "built": "Dec 7",
    "builtAt": 1796644948110,
    "firstWeek": false,
    "songs": [
@@ -382,7 +382,7 @@
   {
    "variant": "hiphop",
    "name": "Wurkout Weekly · Hip-Hop",
-   "built": "Mon, Dec 7",
+   "built": "Dec 7",
    "builtAt": 1796644935613,
    "firstWeek": false,
    "songs": [
@@ -759,7 +759,7 @@
   {
    "variant": "edm",
    "name": "Wurkout Weekly · EDM",
-   "built": "Mon, Dec 7",
+   "built": "Dec 7",
    "builtAt": 1796644942208,
    "firstWeek": false,
    "songs": [
@@ -1139,32 +1139,53 @@
    "key": "rapcaviar",
    "name": "RapCaviar",
    "label": "Spotify's RapCaviar",
-   "updated": "Sun, Dec 6",
+   "updated": "Dec 11",
    "total": 50,
    "onApple": 50,
-   "firstWeek": true,
-   "added": [],
-   "dropped": 0,
-   "top": [
+   "firstWeek": false,
+   "added": [
     {
-     "title": "NEW LIFE (feat. Ye)",
-     "artist": "Don Toliver, Ye"
+     "title": "All My Partnas (feat. Future, Young Thug & Rylo Rodriguez)",
+     "artist": "Lil Baby, Future, Young Thug, Rylo Rodriguez",
+     "onApple": true
     },
     {
-     "title": "Burn This Shit Down (from GTAVI: The Album)",
-     "artist": "Travis Scott, Grand Theft Auto VI"
+     "title": "$100,000,000",
+     "artist": "Don Toliver",
+     "onApple": true
+    },
+    {
+     "title": "Motion (with Jack Harlow)",
+     "artist": "BNYX®, Jack Harlow",
+     "onApple": true
+    },
+    {
+     "title": "Fly Away Pt. 2 (feat. Summer Walker)",
+     "artist": "Wale, Summer Walker",
+     "onApple": true
+    }
+   ],
+   "dropped": 4,
+   "top": [
+    {
+     "title": "War Hero",
+     "artist": "Don Toliver"
     },
     {
      "title": "Ya Hit (feat. Drake, Travis Scott & Loe Shimmy)",
      "artist": "Future, Drake, Travis Scott, Loe Shimmy"
     },
     {
-     "title": "VOGUE (feat. Tame Impala & FKA Twigs)",
-     "artist": "Don Toliver, Tame Impala, FKA twigs"
+     "title": "Burn This Shit Down (from GTAVI: The Album)",
+     "artist": "Travis Scott, Grand Theft Auto VI"
     },
     {
-     "title": "Most Highest",
-     "artist": "Lil Baby"
+     "title": "I Did",
+     "artist": "Offset"
+    },
+    {
+     "title": "Party With The Boys",
+     "artist": "Don Toliver"
     }
    ]
   },
@@ -1172,13 +1193,42 @@
    "key": "mint",
    "name": "mint",
    "label": "Spotify's mint",
-   "updated": "Sun, Dec 6",
+   "updated": "Dec 11",
    "total": 75,
-   "onApple": 74,
-   "firstWeek": true,
-   "added": [],
-   "dropped": 0,
+   "onApple": 75,
+   "firstWeek": false,
+   "added": [
+    {
+     "title": "This One Is For All The Ravers",
+     "artist": "KI/KI",
+     "onApple": true
+    },
+    {
+     "title": "Heaven Knows",
+     "artist": "X CLUB., KETTAMA",
+     "onApple": true
+    },
+    {
+     "title": "White Jeep",
+     "artist": "Omar+",
+     "onApple": true
+    },
+    {
+     "title": "Move",
+     "artist": "Emily Nash",
+     "onApple": true
+    }
+   ],
+   "dropped": 4,
    "top": [
+    {
+     "title": "This One Is For All The Ravers",
+     "artist": "KI/KI"
+    },
+    {
+     "title": "Feel The Power",
+     "artist": "IDEMI"
+    },
     {
      "title": "Addicted",
      "artist": "Larry Latenight, CircoLoco Records"
@@ -1190,14 +1240,6 @@
     {
      "title": "Be Free",
      "artist": "BLOND:ISH, HAYLA"
-    },
-    {
-     "title": "DANGER DANGER (feat. Skepta)",
-     "artist": "Dom Dolla, Solomun, Skepta"
-    },
-    {
-     "title": "Break Ya Neck",
-     "artist": "MPH, IRAH"
     }
    ]
   },
@@ -1205,32 +1247,32 @@
    "key": "hotcountry",
    "name": "Hot Country",
    "label": "Spotify's Hot Country",
-   "updated": "Sun, Dec 6",
+   "updated": "Dec 11",
    "total": 50,
    "onApple": 50,
-   "firstWeek": true,
+   "firstWeek": false,
    "added": [],
    "dropped": 0,
    "top": [
     {
-     "title": "Just A Woman",
-     "artist": "Lainey Wilson"
-    },
-    {
-     "title": "Sleepless in a Hotel Room",
-     "artist": "Luke Combs"
+     "title": "Who Told You That",
+     "artist": "Tucker Wetmore"
     },
     {
      "title": "Last Thing You Need (from GTAVI: The Album)",
      "artist": "Morgan Wallen, Grand Theft Auto VI"
     },
     {
-     "title": "Be Her",
+     "title": "Mess",
+     "artist": "Jordan Davis"
+    },
+    {
+     "title": "Choosin' Texas",
      "artist": "Ella Langley"
     },
     {
-     "title": "No Need For Leavin'",
-     "artist": "Kameron Marlowe"
+     "title": "What You Want",
+     "artist": "Vincent Mason"
     }
    ]
   }
