@@ -1,6 +1,6 @@
 {
- "updated": "Dec 14",
- "updatedAt": 1797249769415,
+ "updated": "Dec 18",
+ "updatedAt": 1797624043595,
  "playlists": [
   {
    "variant": "mixed",
@@ -1139,53 +1139,58 @@
    "key": "rapcaviar",
    "name": "RapCaviar",
    "label": "Spotify's RapCaviar",
-   "updated": "Dec 11",
+   "updated": "Dec 18",
    "total": 50,
-   "onApple": 50,
+   "onApple": 49,
    "firstWeek": false,
    "added": [
     {
-     "title": "All My Partnas (feat. Future, Young Thug & Rylo Rodriguez)",
-     "artist": "Lil Baby, Future, Young Thug, Rylo Rodriguez",
+     "title": "GIVE IT ALL",
+     "artist": "BigXthaPlug",
      "onApple": true
     },
     {
-     "title": "$100,000,000",
-     "artist": "Don Toliver",
+     "title": "Exit",
+     "artist": "YoungBoy Never Broke Again",
+     "onApple": false
+    },
+    {
+     "title": "DOD",
+     "artist": "JT",
      "onApple": true
     },
     {
-     "title": "Motion (with Jack Harlow)",
-     "artist": "BNYX®, Jack Harlow",
+     "title": "Black N Blue",
+     "artist": "Jeezy",
      "onApple": true
     },
     {
-     "title": "Fly Away Pt. 2 (feat. Summer Walker)",
-     "artist": "Wale, Summer Walker",
+     "title": "OFF THE GROUND",
+     "artist": "Loe Shimmy",
      "onApple": true
     }
    ],
-   "dropped": 4,
+   "dropped": 5,
    "top": [
     {
-     "title": "War Hero",
+     "title": "$100,000,000",
      "artist": "Don Toliver"
     },
     {
-     "title": "Ya Hit (feat. Drake, Travis Scott & Loe Shimmy)",
-     "artist": "Future, Drake, Travis Scott, Loe Shimmy"
+     "title": "COUNT UP",
+     "artist": "Gunna"
+    },
+    {
+     "title": "GIVE IT ALL",
+     "artist": "BigXthaPlug"
     },
     {
      "title": "Burn This Shit Down (from GTAVI: The Album)",
      "artist": "Travis Scott, Grand Theft Auto VI"
     },
     {
-     "title": "I Did",
-     "artist": "Offset"
-    },
-    {
-     "title": "Party With The Boys",
-     "artist": "Don Toliver"
+     "title": "Exit",
+     "artist": "YoungBoy Never Broke Again"
     }
    ]
   },
@@ -1193,34 +1198,43 @@
    "key": "mint",
    "name": "mint",
    "label": "Spotify's mint",
-   "updated": "Dec 11",
+   "updated": "Dec 18",
    "total": 75,
    "onApple": 75,
    "firstWeek": false,
    "added": [
     {
-     "title": "This One Is For All The Ravers",
-     "artist": "KI/KI",
+     "title": "Test Us",
+     "artist": "Silva Bumpa, Kepler.",
      "onApple": true
     },
     {
-     "title": "Heaven Knows",
-     "artist": "X CLUB., KETTAMA",
+     "title": "The Middle",
+     "artist": "The Chainsmokers, Crankdat",
      "onApple": true
     },
     {
-     "title": "White Jeep",
-     "artist": "Omar+",
+     "title": "Wanting You",
+     "artist": "Franky Rizardo",
      "onApple": true
     },
     {
-     "title": "Move",
-     "artist": "Emily Nash",
+     "title": "Tere Bin",
+     "artist": "Ahadadream, Nusrat Fateh Ali Khan",
+     "onApple": true
+    },
+    {
+     "title": "Feel It",
+     "artist": "Amal Nemer",
      "onApple": true
     }
    ],
-   "dropped": 4,
+   "dropped": 5,
    "top": [
+    {
+     "title": "Test Us",
+     "artist": "Silva Bumpa, Kepler."
+    },
     {
      "title": "This One Is For All The Ravers",
      "artist": "KI/KI"
@@ -1236,10 +1250,6 @@
     {
      "title": "WORLDWIDE",
      "artist": "PAWSA"
-    },
-    {
-     "title": "Be Free",
-     "artist": "BLOND:ISH, HAYLA"
     }
    ]
   },
@@ -1247,32 +1257,38 @@
    "key": "hotcountry",
    "name": "Hot Country",
    "label": "Spotify's Hot Country",
-   "updated": "Dec 11",
+   "updated": "Dec 18",
    "total": 50,
    "onApple": 50,
    "firstWeek": false,
-   "added": [],
-   "dropped": 0,
+   "added": [
+    {
+     "title": "Made You Cry (feat. Bebe Stockwell)",
+     "artist": "Charles Wesley Godwin, Bebe Stockwell",
+     "onApple": true
+    }
+   ],
+   "dropped": 1,
    "top": [
     {
-     "title": "Who Told You That",
-     "artist": "Tucker Wetmore"
+     "title": "Be By You",
+     "artist": "Luke Combs"
     },
     {
-     "title": "Last Thing You Need (from GTAVI: The Album)",
-     "artist": "Morgan Wallen, Grand Theft Auto VI"
+     "title": "Take Me Back (Leave Me There)",
+     "artist": "Cody Johnson"
     },
     {
-     "title": "Mess",
-     "artist": "Jordan Davis"
+     "title": "You for Me - Smoky Mountain Demo",
+     "artist": "Megan Moroney"
     },
     {
-     "title": "Choosin' Texas",
-     "artist": "Ella Langley"
+     "title": "Burn it Down (feat. Leon Bridges)",
+     "artist": "Shaboozey, Leon Bridges"
     },
     {
-     "title": "What You Want",
-     "artist": "Vincent Mason"
+     "title": "Been By Now",
+     "artist": "Morgan Wallen"
     }
    ]
   }
