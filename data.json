@@ -1,6 +1,6 @@
 {
- "updated": "Dec 28",
- "updatedAt": 1798459624521,
+ "updated": "Jan 1",
+ "updatedAt": 1798833732752,
  "playlists": [
   {
    "variant": "mixed",
@@ -12,7 +12,7 @@
     {
      "title": "Put On (feat. Kanye West)",
      "artist": "Jeezy",
-     "bpm": 80,
+     "bpm": 69,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -30,7 +30,7 @@
     {
      "title": "Higher Ground",
      "artist": "TNGHT",
-     "bpm": 100,
+     "bpm": 80,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -75,7 +75,7 @@
     {
      "title": "Think About Us",
      "artist": "Sonny Fodera, D.O.D & Poppy Baskcomb",
-     "bpm": 124,
+     "bpm": 128,
      "yours": false,
      "debut": true,
      "lastWeek": false,
@@ -147,7 +147,7 @@
     {
      "title": "Badders",
      "artist": "PEEKABOO, Flowdan & Skrillex",
-     "bpm": 140,
+     "bpm": 145,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -156,7 +156,7 @@
     {
      "title": "Down Bad (feat. JID, Bas, J. Cole, EARTHGANG & Young Nudy)",
      "artist": "Dreamville",
-     "bpm": 140,
+     "bpm": 150,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -174,7 +174,7 @@
     {
      "title": "6 Foot 7 Foot (feat. Cory Gunz)",
      "artist": "Lil Wayne",
-     "bpm": 140,
+     "bpm": 158,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -201,20 +201,20 @@
     {
      "title": "No Face",
      "artist": "Drake",
-     "bpm": 140,
+     "bpm": 126,
      "yours": false,
      "debut": true,
      "lastWeek": false,
-     "guess": true
+     "guess": false
     },
     {
      "title": "Radio",
      "artist": "Future",
-     "bpm": 140,
+     "bpm": 171,
      "yours": false,
      "debut": true,
      "lastWeek": false,
-     "guess": true
+     "guess": false
     },
     {
      "title": "Go 2 War",
@@ -228,7 +228,7 @@
     {
      "title": "H•a•m",
      "artist": "Kanye West & JAŸ-Z",
-     "bpm": 142,
+     "bpm": 140,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -246,7 +246,7 @@
     {
      "title": "Faneto",
      "artist": "Chief Keef",
-     "bpm": 143,
+     "bpm": 144,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -273,7 +273,7 @@
     {
      "title": "Love Sosa",
      "artist": "Chief Keef",
-     "bpm": 148,
+     "bpm": 132,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -282,7 +282,7 @@
     {
      "title": "March Madness",
      "artist": "Future",
-     "bpm": 150,
+     "bpm": 180,
      "yours": false,
      "debut": false,
      "lastWeek": false,
@@ -322,7 +322,7 @@
      "yours": false,
      "debut": true,
      "lastWeek": false,
-     "guess": true
+     "guess": false
     },
     {
      "title": "R.I.P.",
@@ -371,8 +371,8 @@
     }
    ],
    "bpm": [
-    80,
-    164
+    69,
+    180
    ],
    "yours": 20,
    "fresh": 20,
@@ -398,7 +398,7 @@
     {
      "title": "HiiiPower",
      "artist": "Kendrick Lamar",
-     "bpm": 76,
+     "bpm": 81,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -407,7 +407,7 @@
     {
      "title": "Legend Has It",
      "artist": "Run The Jewels",
-     "bpm": 85,
+     "bpm": 60,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -416,7 +416,7 @@
     {
      "title": "Bitch, Don’t Kill My Vibe",
      "artist": "Kendrick Lamar",
-     "bpm": 90,
+     "bpm": 67,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -434,7 +434,7 @@
     {
      "title": "Takeover",
      "artist": "JAŸ-Z",
-     "bpm": 96,
+     "bpm": 87,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -560,7 +560,7 @@
     {
      "title": "redrum",
      "artist": "21 Savage",
-     "bpm": 140,
+     "bpm": 172,
      "yours": false,
      "debut": false,
      "lastWeek": false,
@@ -569,7 +569,7 @@
     {
      "title": "Type Shit",
      "artist": "Future, Metro Boomin, Travis Scott & Playboi Carti",
-     "bpm": 140,
+     "bpm": 145,
      "yours": false,
      "debut": false,
      "lastWeek": false,
@@ -578,11 +578,11 @@
     {
      "title": "The Largest",
      "artist": "BigXthaPlug",
-     "bpm": 140,
+     "bpm": 131,
      "yours": false,
      "debut": true,
      "lastWeek": false,
-     "guess": true
+     "guess": false
     },
     {
      "title": "WTF GOIN",
@@ -596,7 +596,7 @@
     {
      "title": "Look At Me!",
      "artist": "XXXTENTACION",
-     "bpm": 142,
+     "bpm": 139,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -614,7 +614,7 @@
     {
      "title": "Back in Blood (feat. Lil Durk)",
      "artist": "Pooh Shiesty",
-     "bpm": 143,
+     "bpm": 147,
      "yours": false,
      "debut": false,
      "lastWeek": false,
@@ -632,7 +632,7 @@
     {
      "title": "B.M.F. (Blowin' Money Fast) [feat. Styles P]",
      "artist": "Rick Ross",
-     "bpm": 150,
+     "bpm": 140,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -650,7 +650,7 @@
     {
      "title": "Super Gremlin",
      "artist": "Kodak Black",
-     "bpm": 150,
+     "bpm": 146,
      "yours": false,
      "debut": false,
      "lastWeek": false,
@@ -704,7 +704,7 @@
     {
      "title": "Sum 2 Prove",
      "artist": "Lil Baby",
-     "bpm": 140,
+     "bpm": 124,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -713,7 +713,7 @@
     {
      "title": "No Hands (feat. Roscoe Dash & Wale)",
      "artist": "Waka Flocka Flame",
-     "bpm": 133,
+     "bpm": 131,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -722,7 +722,7 @@
     {
      "title": "Miami 2 Ibiza",
      "artist": "Swedish House Mafia & Tinie Tempah",
-     "bpm": 122,
+     "bpm": 127,
      "yours": false,
      "debut": false,
      "lastWeek": false,
@@ -748,8 +748,8 @@
     }
    ],
    "bpm": [
-    75,
-    156
+    60,
+    172
    ],
    "yours": 20,
    "fresh": 20,
@@ -793,7 +793,7 @@
     {
      "title": "Language",
      "artist": "Porter Robinson",
-     "bpm": 123,
+     "bpm": 128,
      "yours": false,
      "debut": true,
      "lastWeek": false,
@@ -802,7 +802,7 @@
     {
      "title": "Paradise Again",
      "artist": "Swedish House Mafia",
-     "bpm": 124,
+     "bpm": 155,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -811,7 +811,7 @@
     {
      "title": "Hurricane",
      "artist": "Ofenbach & Ella Henderson",
-     "bpm": 124,
+     "bpm": 126,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -820,7 +820,7 @@
     {
      "title": "Somedays",
      "artist": "Sonny Fodera, Jazzy & D.O.D",
-     "bpm": 124,
+     "bpm": 128,
      "yours": false,
      "debut": true,
      "lastWeek": false,
@@ -829,7 +829,7 @@
     {
      "title": "Love Tonight (David Guetta Remix Edit)",
      "artist": "Shouse & David Guetta",
-     "bpm": 124,
+     "bpm": 126,
      "yours": false,
      "debut": false,
      "lastWeek": false,
@@ -838,7 +838,7 @@
     {
      "title": "Dream Bigger (Radio Edit)",
      "artist": "Axwell Λ Ingrosso",
-     "bpm": 124,
+     "bpm": 125,
      "yours": false,
      "debut": false,
      "lastWeek": false,
@@ -856,7 +856,7 @@
     {
      "title": "The Otherside",
      "artist": "Acraze & Paige Cavell",
-     "bpm": 125,
+     "bpm": 126,
      "yours": true,
      "debut": true,
      "lastWeek": false,
@@ -892,7 +892,7 @@
     {
      "title": "Wake Me Up (EDX Miami Sunset Radio Edit)",
      "artist": "Avicii",
-     "bpm": 126,
+     "bpm": 128,
      "yours": false,
      "debut": false,
      "lastWeek": false,
@@ -901,7 +901,7 @@
     {
      "title": "Drifting",
      "artist": "Tiësto & Poppy Baskcomb",
-     "bpm": 126,
+     "bpm": 130,
      "yours": false,
      "debut": true,
      "lastWeek": false,
@@ -910,7 +910,7 @@
     {
      "title": "The Less I Know The Better",
      "artist": "Mau P",
-     "bpm": 127,
+     "bpm": 128,
      "yours": false,
      "debut": false,
      "lastWeek": false,
@@ -919,7 +919,7 @@
     {
      "title": "Calling (Lose My Mind) [Radio Edit] [feat. Ryan Tedder]",
      "artist": "Sebastian Ingrosso & Alesso",
-     "bpm": 128,
+     "bpm": 125,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -955,7 +955,7 @@
     {
      "title": "Right This Second",
      "artist": "deadmau5",
-     "bpm": 128,
+     "bpm": 96,
      "yours": true,
      "debut": true,
      "lastWeek": false,
@@ -991,7 +991,7 @@
     {
      "title": "Hit It Pump It",
      "artist": "Bingo Players",
-     "bpm": 128,
+     "bpm": 130,
      "yours": false,
      "debut": true,
      "lastWeek": false,
@@ -1009,7 +1009,7 @@
     {
      "title": "Endorphin",
      "artist": "Burial",
-     "bpm": 135,
+     "bpm": 165,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -1036,7 +1036,7 @@
     {
      "title": "Me and You",
      "artist": "Nero",
-     "bpm": 140,
+     "bpm": 144,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -1081,7 +1081,7 @@
     {
      "title": "Wasted (feat. Matthew Koma)",
      "artist": "Tiësto",
-     "bpm": 128,
+     "bpm": 112,
      "yours": true,
      "debut": true,
      "lastWeek": false,
@@ -1090,7 +1090,7 @@
     {
      "title": "Lose Control (Tiësto Remix)",
      "artist": "Teddy Swims",
-     "bpm": 126,
+     "bpm": 128,
      "yours": false,
      "debut": false,
      "lastWeek": false,
@@ -1099,7 +1099,7 @@
     {
      "title": "My High",
      "artist": "Disclosure & slowthai",
-     "bpm": 125,
+     "bpm": 133,
      "yours": true,
      "debut": false,
      "lastWeek": false,
@@ -1125,7 +1125,7 @@
     }
    ],
    "bpm": [
-    100,
+    96,
     174
    ],
    "yours": 20,
@@ -1139,31 +1139,19 @@
    "key": "rapcaviar",
    "name": "RapCaviar",
    "label": "Spotify's RapCaviar",
-   "updated": "Dec 25",
+   "updated": "Jan 1",
    "total": 50,
    "onApple": 49,
    "firstWeek": false,
    "added": [
     {
-     "title": "AK47",
-     "artist": "Meek Mill",
-     "onApple": false
+     "title": "09",
+     "artist": "Doja Cat",
+     "onApple": true
     }
    ],
    "dropped": 1,
    "top": [
-    {
-     "title": "NEW LIFE (feat. Ye)",
-     "artist": "Don Toliver, Ye"
-    },
-    {
-     "title": "COUNT UP",
-     "artist": "Gunna"
-    },
-    {
-     "title": "GIVE IT ALL",
-     "artist": "BigXthaPlug"
-    },
     {
      "title": "Burn This Shit Down (from GTAVI: The Album)",
      "artist": "Travis Scott, Grand Theft Auto VI"
@@ -1171,6 +1159,18 @@
     {
      "title": "Party With The Boys",
      "artist": "Don Toliver"
+    },
+    {
+     "title": "GIVE IT ALL",
+     "artist": "BigXthaPlug"
+    },
+    {
+     "title": "Ya Hit (feat. Drake, Travis Scott & Loe Shimmy)",
+     "artist": "Future, Drake, Travis Scott, Loe Shimmy"
+    },
+    {
+     "title": "COUNT UP",
+     "artist": "Gunna"
     }
    ]
   },
@@ -1178,14 +1178,14 @@
    "key": "mint",
    "name": "mint",
    "label": "Spotify's mint",
-   "updated": "Dec 25",
+   "updated": "Jan 1",
    "total": 75,
    "onApple": 75,
    "firstWeek": false,
    "added": [
     {
-     "title": "Flaurrr",
-     "artist": "Frost Children, Kim Petras",
+     "title": "will u still be dere?",
+     "artist": "ktmelodies",
      "onApple": true
     }
    ],
@@ -1217,32 +1217,43 @@
    "key": "hotcountry",
    "name": "Hot Country",
    "label": "Spotify's Hot Country",
-   "updated": "Dec 25",
+   "updated": "Jan 1",
    "total": 50,
    "onApple": 50,
    "firstWeek": false,
-   "added": [],
-   "dropped": 0,
+   "added": [
+    {
+     "title": "Ride All Night",
+     "artist": "Lainey Wilson",
+     "onApple": true
+    },
+    {
+     "title": "Two Truths and a Lie",
+     "artist": "Jon Pardi",
+     "onApple": true
+    }
+   ],
+   "dropped": 2,
    "top": [
     {
-     "title": "Be Her",
-     "artist": "Ella Langley"
+     "title": "Ride All Night",
+     "artist": "Lainey Wilson"
     },
     {
-     "title": "No Need For Leavin'",
-     "artist": "Kameron Marlowe"
+     "title": "Last Thing You Need (from GTAVI: The Album)",
+     "artist": "Morgan Wallen, Grand Theft Auto VI"
     },
     {
-     "title": "Sleepless in a Hotel Room",
-     "artist": "Luke Combs"
+     "title": "Jaded (feat. Ella Langley)",
+     "artist": "Koe Wetzel, Ella Langley"
     },
     {
-     "title": "Been By Now",
-     "artist": "Morgan Wallen"
+     "title": "Bet On That",
+     "artist": "Blake Whiten"
     },
     {
-     "title": "Say When",
-     "artist": "Megan Moroney"
+     "title": "Snakeskin Boots",
+     "artist": "Miranda Lambert, Ella Langley"
     }
    ]
   }
